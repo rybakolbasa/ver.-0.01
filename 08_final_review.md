@@ -216,6 +216,7 @@ Final Review выполняет **быструю сквозную проверк
 - Общий ToV соответствует [09_style_guide.md](09_style_guide.md).
 - Общий ритм не сводится к метроному по всей статье.
 - Нет массированного использования одного и того же приёма через всю статью (например, риторические вопросы в каждом разделе, одинаковые заходы абзацев).
+- Базовые нормы языка и типографики соответствуют [12_language_norms.md](12_language_norms.md): кавычки, тире/дефис, отсутствие тавтологии и явных канцеляризмов на уровне целой статьи.
 
 > Различия между Style и Neuroslop см. в [09_style_guide.md](09_style_guide.md) и [11_neuroslop_policy.md](11_neuroslop_policy.md).
 
@@ -340,6 +341,7 @@ Final Review выполнен корректно, если:
 - `[PASS/FAIL]` Объём и macro-rhythm в норме.
 - `[PASS/FAIL]` Fact-check Gate пройден.
 - `[PASS/FAIL]` Neuroslop & Style Gate пройден.
+- `[PASS/FAIL]` Базовые нормы языка и типографики соответствуют `12_language_norms.md`.
 - `[PASS/FAIL]` Unresolved risks учтены.
 - `[PASS/FAIL]` Результат записан в `runlog.md / Final verification`.
 
@@ -367,3 +369,4 @@ Final Review **не должен**:
 - [09_style_guide.md](09_style_guide.md) — стиль и ToV.
 - [10_fact_checking.md](10_fact_checking.md) — правила фактчекинга.
 - [11_neuroslop_policy.md](11_neuroslop_policy.md) — анти-нейрослоп критерии.
+- [12_language_norms.md](12_language_norms.md) — нормы русского языка и базовая типографика.

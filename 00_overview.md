@@ -29,6 +29,7 @@
 9. [09_style_guide.md](09_style_guide.md) — стиль и tone of voice (общие правила)  
 10. [10_fact_checking.md](10_fact_checking.md) — фактчекинг и работа с источниками  
 11. [11_neuroslop_policy.md](11_neuroslop_policy.md) — анти-паттерны “нейрослопа” и критерии недопустимого текста  
+12. [12_language_norms.md](12_language_norms.md) — нормы русского языка и базовая типографика
 
 > Правило исполнения: не переходить к следующему шагу, пока не пройден **Stage Gate (DoD check)** текущего этапа (проверка результата этапа по его Definition of Done).  
 > Для этапа написания текста по разделам дополнительно требуется **Section Review** (проверка качества написанного раздела) по регламенту [06_section_review_agent.md](06_section_review_agent.md).
